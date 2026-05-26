@@ -14,7 +14,6 @@
 - Finish screen with winner display
 - Cockpit camera and third-person camera
 - Camera switching system
-- Speedometer UI
 - Engine sound system (idle, acceleration, deceleration)
 - Restart and main menu system
 - AI racing line system
